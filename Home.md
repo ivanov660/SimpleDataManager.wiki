@@ -1,6 +1,6 @@
 Статьи:
 
-* * Статья [Простой менеджер данных (simple data manager)](https://infostart.ru/1c/tools/2119404/)
+* Статья [Простой менеджер данных (simple data manager)](https://infostart.ru/1c/tools/2119404/)
 
 Видео инструкции по работе с инструментом:
 
