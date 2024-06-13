@@ -1,6 +1,7 @@
 Статьи:
 
 * Статья [Простой менеджер данных (simple data manager)](https://infostart.ru/1c/tools/2119404/)
+![](https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg)
 
 Видео инструкции по работе с инструментом:
 
